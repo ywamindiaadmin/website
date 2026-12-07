@@ -67,6 +67,7 @@
   var finePointer = window.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches;
   var head = document.querySelector('.head'), bar = document.querySelector('.progress'), toTop = document.querySelector('.to-top');
   var hero = document.querySelector('.home main > .sec:first-child');
+  var intros = document.querySelectorAll('main > .sec-intro');
   if (editing) root.classList.add('is-editing');
   if (toTop) toTop.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }); });
 
@@ -78,7 +79,7 @@
       entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
     }, { rootMargin: '0px 0px -2% 0px', threshold: 0 });
     Array.prototype.forEach.call(document.querySelectorAll('main .b, main .card, .post-title, .post-share, .post-nav'), function (el) {
-      if (hero && hero.contains(el)) return;
+      if (el.closest('.sec-intro')) return;
       if (el.classList.contains('b-spacer')) return;
       var col = el.closest('.col'), d = 0;
       if (col && col.parentNode) d = Array.prototype.indexOf.call(col.parentNode.children, col) * 0.09;
@@ -89,27 +90,65 @@
     // safety net: never leave anything hidden (printing, odd browsers)
     window.addEventListener('beforeprint', function () { Array.prototype.forEach.call(document.querySelectorAll('.rv'), function (el) { el.classList.add('in'); }); });
 
-    // home page's first section: a scroll cue, and the words drift a little with the mouse
-    if (hero) {
-      var cue = document.createElement('span'); cue.className = 'scroll-cue'; cue.setAttribute('aria-hidden', 'true'); hero.appendChild(cue);
-      if (finePointer) hero.addEventListener('pointermove', function (e) {
-        var r = hero.getBoundingClientRect();
-        hero.style.setProperty('--mx', ((e.clientX - r.left) / r.width - 0.5) * 2);
-        hero.style.setProperty('--my', ((e.clientY - r.top) / r.height - 0.5) * 2);
+    // page headers: a slowly turning 3D globe on the home page, floating shapes on the others (decoration only);
+    // they and the words move a little with the mouse
+    Array.prototype.forEach.call(intros, function (sec) {
+      var deco = document.createElement('div');
+      deco.setAttribute('aria-hidden', 'true');
+      if (sec === hero) {
+        deco.className = 'globe';
+        var rings = '';
+        for (var i = 0; i < 12; i++) rings += '<i style="transform:rotateY(' + (i * 15) + 'deg)"></i>';
+        [-60, -30, 0, 30, 60].forEach(function (a) {
+          var r = Math.cos(a * Math.PI / 180), z = Math.sin(a * Math.PI / 180) * 50;
+          rings += '<i class="lat" style="transform:rotateX(90deg) translateZ(' + z.toFixed(1) + '%) scale(' + r.toFixed(3) + ')"></i>';
+        });
+        [[0, 0, 50], [70, 20, 50], [150, -35, 50], [230, 40, 50], [300, -10, 50]].forEach(function (d) {
+          rings += '<b style="transform:rotateY(' + d[0] + 'deg) rotateX(' + d[1] + 'deg) translateZ(min(310px, 31vw))"></b>';
+        });
+        deco.innerHTML = '<div class="globe-in"><div class="globe-spin">' + rings + '</div></div>';
+        var cue = document.createElement('span'); cue.className = 'scroll-cue'; cue.setAttribute('aria-hidden', 'true'); sec.appendChild(cue);
+      } else {
+        deco.innerHTML = '<span class="orb o1"></span><span class="orb o2"></span><span class="orb o3"></span>';
+        deco.style.cssText = 'position:absolute;inset:0;z-index:1;pointer-events:none';
+      }
+      sec.insertBefore(deco, sec.querySelector('.sec-in'));
+      if (finePointer) sec.addEventListener('pointermove', function (e) {
+        var r = sec.getBoundingClientRect();
+        sec.style.setProperty('--mx', (((e.clientX - r.left) / r.width - 0.5) * 2).toFixed(3));
+        sec.style.setProperty('--my', (((e.clientY - r.top) / r.height - 0.5) * 2).toFixed(3));
       });
-    }
+    });
 
-    // 3D tilt on photos in columns and on place cards (mouse and trackpad only)
+    // numbers in a header (COVID-19 page) count up once; they always end on the exact text
+    Array.prototype.forEach.call(document.querySelectorAll('.sec-intro .row .b-text h2'), function (h) {
+      var txt = h.textContent, m = txt.match(/^(\D*)([\d,]+)(\D*)$/);
+      if (!m) return;
+      var end = parseInt(m[2].replace(/,/g, ''), 10), comma = m[2].indexOf(',') > -1, t0 = null;
+      function fmt(n) { var s = String(n); return comma ? s.replace(/\B(?=(\d{3})+(?!\d))/g, ',') : s; }
+      function step(t) {
+        if (t0 === null) t0 = t;
+        var k = Math.min(1, (t - t0) / 1600), e = 1 - Math.pow(1 - k, 3);
+        h.textContent = k < 1 ? m[1] + fmt(Math.round(end * e)) + m[3] : txt;
+        if (k < 1) requestAnimationFrame(step);
+      }
+      h.textContent = m[1] + '0' + m[3];
+      setTimeout(function () { requestAnimationFrame(step); }, 350);
+    });
+
+    // 3D tilt (mouse and trackpad only): photos in columns tilt alone; photo cards, posters, coloured tiles and project
+    // cards tilt as a whole, with their words floating above the photo
     if (finePointer) {
-      var tiltable = document.querySelectorAll('main .row .b-image img, main .card');
+      var tiltable = document.querySelectorAll('main .row .b-image.lay-inline img, main .b-image.lay-card, main .b-image.lay-poster, main .b-text.tile, main .card');
       Array.prototype.forEach.call(tiltable, function (el) {
         var t = el;
         if (el.tagName === 'IMG') {
           if (el.closest('.sec-img')) return;
           t = document.createElement('span'); t.className = 'tilt' + (/\.png($|\?)/i.test(el.currentSrc || el.src) ? '' : ' boxy');
           el.parentNode.insertBefore(t, el); t.appendChild(el);
-        } else t.classList.add('tilt');
-        var max = el.tagName === 'IMG' ? 7 : 5;
+        } else t.classList.add('tilt', el.classList.contains('tile') ? 'flat' : 'glare');
+        var frame = el.tagName === 'IMG' && el.closest('.framed');
+        var max = el.tagName === 'IMG' ? 7 : el.classList.contains('card') ? 5 : 9;
         t.addEventListener('pointermove', function (e) {
           var r = t.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
           t.classList.add('on');
@@ -117,8 +156,12 @@
           t.style.setProperty('--rx', ((0.5 - y) * max * 2).toFixed(2) + 'deg');
           t.style.setProperty('--gx', (x * 100).toFixed(1) + '%');
           t.style.setProperty('--gy', (y * 100).toFixed(1) + '%');
+          if (frame) { frame.style.setProperty('--rx', t.style.getPropertyValue('--rx')); frame.style.setProperty('--ry', t.style.getPropertyValue('--ry')); }
         });
-        t.addEventListener('pointerleave', function () { t.classList.remove('on'); t.style.setProperty('--rx', '0deg'); t.style.setProperty('--ry', '0deg'); });
+        t.addEventListener('pointerleave', function () {
+          t.classList.remove('on'); t.style.setProperty('--rx', '0deg'); t.style.setProperty('--ry', '0deg');
+          if (frame) { frame.style.setProperty('--rx', '0deg'); frame.style.setProperty('--ry', '0deg'); }
+        });
       });
     }
   }

@@ -45,10 +45,20 @@ blocks `text`, `image`, `button`, `spacer`, `line`, `quote`, `map`, `form`, `cod
 
 ## Look
 
-From the old Divi site: Open Sans; red #c3402e, orange #efa30c, sand #d9d5ca; black top bar with phone and email; white logo
-and white menu over a full-width photo header on every page, a red Donate button; the header turns dark navy when you
-scroll; dark grey footer (#292a2a) with three columns and orange headings, and a darker copyright bar.
-The Divi theme's code was **not** copied; the CSS is written from scratch.
+Colours from the old Divi site (red #c3402e, orange #efa30c, sand #d9d5ca), redone as a modern design in Dec 2026
+(the Divi theme's code was **not** copied; the CSS is written from scratch):
+- Fonts: Plus Jakarta Sans for headings, Inter for text (Google Fonts, allowed in `csp()`).
+- Black top bar with phone and email. A white logo and menu sit over a full-width photo header on every page.
+  The red Donate button is a gradient pill. When you scroll, the header becomes a floating glass bar.
+  Phones get a full-screen dark menu.
+- Page headers: the subtitle sits in a glass pill. COVID-19 stats are glass boxes that count up (always ending on the real text).
+- 3D: the home header has a rotating wireframe globe that follows the mouse. Other headers have glowing orbs.
+  Photos, cards, posters and tiles tilt in 3D under the mouse. Photos beside text get a layered frame.
+  Content rises in as you scroll. All motion is off for `prefers-reduced-motion` (`.motion` class in site.js).
+- Rows of only photos become a photo grid (`.row.gallery`, 2 across on phones). Rows of only buttons stay side by side.
+  PDF links show as file chips.
+- Dark footer with glows, glass columns and orange headings.
+- Breakpoints 1180 / 1024 (menu button) / 860 (rows stack) / 640. Checked at 1440, 1024, 768 and 390 px.
 
 ## Build and preview
 

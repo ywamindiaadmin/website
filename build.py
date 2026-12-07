@@ -159,11 +159,22 @@ def render_item(it, key, ctx, width):
     if it.get('float') in ('left', 'right'):
         fl = ' fl-%s" style="--span:%d' % (it['float'], int(it.get('span') or 6))
     if t == 'row':
-        total = sum(int(c.get('span') or 1) for c in it.get('cols', [])) or 12
-        cols = ''.join('<div class="col" style="--w:%.4f%%">%s</div>' % (
-            100.0 * int(c.get('span') or 1) / total, render_items(c.get('items'), '%s.cols.%d.items' % (key, j), ctx, int(c.get('span') or 12)))
-            for j, c in enumerate(it.get('cols', [])))
-        return '<div class="row%s">%s</div>' % (' row-btnmap' if is_btnmap(it) else '', cols)
+        cl = it.get('cols', [])
+        total = sum(int(c.get('span') or 1) for c in cl) or 12
+        kinds = [[x.get('t') for x in (c.get('items') or []) if isinstance(x, dict)] for c in cl]
+        inline = lambda c: [x for x in (c.get('items') or []) if x.get('t') == 'image' and x.get('layout') in (None, '', 'inline')]
+        # a grid of photos only (the relief project galleries), a row of buttons only, or a photo beside text (framed)
+        gallery = len(cl) >= 2 and all(k == ['image'] for k in kinds) and all(inline(c) for c in cl)
+        buttons = len(cl) >= 2 and all(k and set(k) <= {'button', 'spacer'} for k in kinds)
+        has_text = any('text' in k for k in kinds)
+        cols = []
+        for j, c in enumerate(cl):
+            h = render_items(c.get('items'), '%s.cols.%d.items' % (key, j), ctx, int(c.get('span') or 12))
+            if has_text and kinds[j] == ['image'] and inline(c):
+                h = h.replace('class="b b-image lay-inline', 'class="b b-image lay-inline framed', 1)
+            cols.append('<div class="col" style="--w:%.4f%%">%s</div>' % (100.0 * int(c.get('span') or 1) / total, h))
+        cls = (' row-btnmap' if is_btnmap(it) else '') + (' gallery' if gallery else '') + (' buttons' if buttons else '')
+        return '<div class="row%s">%s</div>' % (cls, ''.join(cols))
     if t == 'text':
         tone = ' tile tile-' + it['tone'] if it.get('tone') in ('orange', 'red', 'sand', 'dark') else ''
         return '<div class="b b-text%s%s"%s>%s</div>' % (tone, fl, E(key + '.html'), rich(it.get('html')))
@@ -239,7 +250,7 @@ def render_item(it, key, ctx, width):
     return ''
 
 # ---------------------------------------------------------------- page shell
-FONTS = 'https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,400..600&display=swap'
+FONTS = 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500..800&family=Inter:ital,wght@0,400..600;1,400&display=swap'
 
 def nav_html(st, cls):
     out = []
