@@ -11,7 +11,7 @@ ywamsanfrancisco.org, and never use anyone's personal GitHub account for it.
 - Cloudflare: account Admin@ywamindia.org (ywamindia Chrome profile), workers.dev subdomain `ywamindia`.
   Admin sign-in service: Worker `ywamindia-admin` + D1 database `ywamindia-admin` (setup in `service/README.md`).
 - Domain ywamindia.org: DNS at Hostinger (nameservers dns-parking.com). Email is Google Workspace: **never touch the MX records.**
-- Until launch the site is previewed at https://ywamindiaadmin.github.io/website/ (docs/LAUNCH.md).
+- Live at https://ywamindia.org on GitHub Pages since 7 Dec 2026 (DNS at Hostinger: GitHub A records + www CNAME; MX untouched). Launch steps in docs/LAUNCH.md.
 
 ## Layout
 

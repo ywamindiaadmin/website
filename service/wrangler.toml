@@ -6,11 +6,9 @@ compatibility_date = "2024-11-01"
 [vars]
 REPO = "ywamindiaadmin/website"
 BRANCH = "main"
-# Before launch the admin is used on the preview (ywamindiaadmin.github.io/website/admin/). At the domain switch
-# (docs/LAUNCH.md): remove the github.io origin and set ADMIN_URL / SITE_URL back to https://ywamindia.org/...
-ALLOWED_ORIGINS = "https://ywamindia.org,https://www.ywamindia.org,https://ywamindiaadmin.github.io"
-ADMIN_URL = "https://ywamindiaadmin.github.io/website/admin/"
-SITE_URL = "https://ywamindiaadmin.github.io/website/"
+ALLOWED_ORIGINS = "https://ywamindia.org,https://www.ywamindia.org"
+ADMIN_URL = "https://ywamindia.org/admin/"
+SITE_URL = "https://ywamindia.org/"
 MAIL_FROM = "YWAM India website <forms@ywamindia.org>"
 # The name of the GitHub Actions workflow that builds the site (the admin shows "Live on the site" when it finishes).
 BUILD_WORKFLOW = "Build site"

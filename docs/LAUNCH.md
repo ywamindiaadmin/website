@@ -24,7 +24,7 @@ from **People**, and set **Settings → Form emails**.
 ## 4. Check the preview
 Every page, the menu on a phone, the Financials PDFs, the contact form, the Donate page.
 
-## 5. Move the domain (Hostinger DNS)
+## 5. Move the domain (Hostinger DNS): done 7 Dec 2026
 1. Repository → Settings → Pages → **Custom domain**: `ywamindia.org` → Save.
 2. Hostinger → Domains → ywamindia.org → **DNS / Nameservers**:
    - Replace the `@` **A** records (now 147.79.120.42 / 77.37.76.46, Hostinger) with GitHub's:
