@@ -476,7 +476,7 @@ def main():
     rp = os.path.join(CONTENT, 'redirects.json')
     for r in (json.load(open(rp)).get('redirects', []) if os.path.exists(rp) else []):
         src, dst = str(r.get('from', '')), url(r.get('to'))
-        if not re.match(r'^/([a-z0-9][a-z0-9-]*/)+$', src) or os.path.exists(os.path.join(OUT, src.strip('/'), 'index.html')): continue
+        if not re.match(r'^/([a-z0-9][a-z0-9_-]*/)+$', src) or os.path.exists(os.path.join(OUT, src.strip('/'), 'index.html')): continue
         os.makedirs(os.path.join(OUT, src.strip('/')), exist_ok=True)
         open(os.path.join(OUT, src.strip('/'), 'index.html'), 'w').write(
             '<!DOCTYPE html><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="%s">'
