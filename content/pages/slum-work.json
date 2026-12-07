@@ -1,0 +1,34 @@
+{
+ "path": "/slum-work/",
+ "title": "Slum Work",
+ "description": "",
+ "type": "page",
+ "sections": [
+  {
+   "id": "intro",
+   "background": {
+    "src": "uploads/ywam_slums_hero.jpg",
+    "focus": "0.5,0.5"
+   },
+   "items": [
+    {
+     "t": "text",
+     "html": "<p class=\"ta-center\">Slum Work</p>"
+    },
+    {
+     "t": "text",
+     "html": "<p class=\"ta-center\">elevating life in the slums</p>"
+    }
+   ]
+  },
+  {
+   "id": "main",
+   "items": [
+    {
+     "t": "text",
+     "html": "<p>YWAM conducts community development programs among slums in major Indian cities such as Bangalore, Bhopal, Calcutta, Chennai, Delhi, Hyderabad, Mumbai and Pune.</p> <p>We educate slum dwellers on basic hygiene issues and provide primary health care services. Our slum program has encompassed adult literacy programs, micro-enterprises, savings scheme programs, day care facilities for children, vocational training and sustainable income generating programs for young girls and women.</p>"
+    }
+   ]
+  }
+ ]
+}

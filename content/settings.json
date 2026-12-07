@@ -1,0 +1,48 @@
+{
+ "site_title": "Youth With A Mission India",
+ "tagline": "Serving Where Needed The Most",
+ "description": "",
+ "logo": "uploads/yoman_flavicon.png",
+ "phone": "+91-44-24718410",
+ "email": "ywamin@gmail.com",
+ "nav": [
+  {
+   "label": "Home",
+   "url": "/"
+  },
+  {
+   "label": "About Us",
+   "url": "/about-us/"
+  },
+  {
+   "label": "Projects",
+   "url": "/projects/"
+  },
+  {
+   "label": "Financials",
+   "url": "/financials/"
+  },
+  {
+   "label": "Contact",
+   "url": "/contact/"
+  }
+ ],
+ "donate_label": "Donate",
+ "donate_url": "/donations/donate/",
+ "footer_cols": [
+  {
+   "html": "<h4>Youth With A Mission India</h4><p>Youth With A Mission is a Registered Trust under Indian Trust Act 1882.</p> <p>By using our website, <a href=\"/ywam-india-disclaimer/\"> you accept this disclaimer in full </a></p>"
+  },
+  {
+   "html": "<h4>Bangalore Office</h4><p>No:18, 2nd Floor,<br> 3rd Cross Street, Sai Layout,<br> Horamavu Agara Main Road,<br> Kaveri Nagar, Bangalore,<br> Karnataka,<br> Bangalore -560043</p> <p>Phone: +91-80-50009499</p> <p>Email: ywamin@gmail.com</p>"
+  },
+  {
+   "html": "<h4>Chennai Office (Admin)</h4><p>#7A, MM Ramasamy Street, Jafferkhanpet, Chennai – 600 083, Tamilnadu, India</p> <p>Phone: +91-44-24718410</p> <p>Email: ywamin@gmail.com</p>"
+  }
+ ],
+ "footer_links": [],
+ "footer_note": "Designed with ❤️ by samueltech",
+ "form_email": "",
+ "analytics_cloudflare_token": "",
+ "analytics_ga4_id": ""
+}

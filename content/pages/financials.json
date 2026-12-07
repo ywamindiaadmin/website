@@ -1,0 +1,118 @@
+{
+ "path": "/financials/",
+ "title": "Financials",
+ "description": "",
+ "type": "page",
+ "sections": [
+  {
+   "id": "intro",
+   "background": {
+    "src": "uploads/ywam_in_financials.jpg",
+    "focus": "0.5,0.5"
+   },
+   "items": [
+    {
+     "t": "text",
+     "html": "<h1>Financial Accountability</h1>"
+    },
+    {
+     "t": "text",
+     "html": "<p class=\"ta-center\">YWAM India is committed to financial accountability and transparency.</p>"
+    }
+   ]
+  },
+  {
+   "id": "main",
+   "tone": "sand",
+   "items": [
+    {
+     "t": "text",
+     "html": "<h3>YWAM India believes that true accountability is a matter of lifestyle and has to be practiced in all areas of life.</h3>"
+    },
+    {
+     "t": "text",
+     "html": "<p>Youth With A Mission is Registered under Indian Trust Act 1882.</p> <p>Youth With A Mission is registered u/s 12A of the Income Tax Act, 1961.</p> <p>Youth With A Mission is registered under section 6 (1) (a) of the Foreign Contribution (Regulation) Act, 1976.</p> <p>Youth With A Mission’s accounts are audited by chartered accountants Charles Prabakar &amp; Associates, Bangalore.</p>"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "tone": "red",
+   "items": [
+    {
+     "t": "text",
+     "html": "<h1>Legal and Financial Information</h1>"
+    },
+    {
+     "t": "text",
+     "html": "<p class=\"ta-center\">updated : 22.12.2025</p>"
+    },
+    {
+     "t": "line"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "items": [
+    {
+     "t": "row",
+     "cols": [
+      {
+       "span": 6,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/ywam_in_annual_returns.jpg",
+         "alt": "Annual Returns",
+         "layout": "poster",
+         "caption": "<h1>Annual Returns</h1>"
+        }
+       ]
+      },
+      {
+       "span": 6,
+       "items": [
+        {
+         "t": "text",
+         "html": "<h3>2024 - 2025</h3><p><a href=\"/uploads/files/FCRA-2024-2025.pdf\" target=\"_blank\">FCRA Audited Financial Statement</a></p><h3>2023 - 2024</h3><p><a href=\"/uploads/files/Audit-Report-FC-2023-24.pdf\" target=\"_blank\">FCRA Audtited Financial Statement</a></p><h3>2022-2023</h3><p><a href=\"/uploads/files/Audited-Statement-of-Accounts.pdf\">FCRA Audited Financial Statement</a></p><h3>2021 – 2022</h3><p><a href=\"/uploads/files/FCRA-Audited-Financial-Statement.pdf\" target=\"_blank\">FCRA Audited Financial Statement</a></p><h3>2020 – 2021</h3><p><a href=\"https://ywamindia.org/wp-content/uploads/Financials/FCRA%20Quarterly%20Reports/2021-2022/FCRA%20Audited%20Reports_2020-2021.pdf\" target=\"_blank\">FCRA Audited Financial Statement</a></p><h3>2019 – 2020</h3><p><a href=\"/uploads/files/YWAM-India-Annual-Report-2019-2020.pdf\" target=\"_blank\">FCRA Audited Financial Statement</a></p><h3>2018 – 2019</h3><p><a href=\"/uploads/files/YWAM-India-Annual-Report-2018-2019.pdf\" target=\"_blank\">FCRA Audited Financial Statement</a></p><h3>2014 - 2018</h3><p><a href=\"/uploads/files/YWAM-India-Annual-Report-2017-2018.pdf\" target=\"_blank\">2017 -2018 FCRA Audited Financial Statement</a></p> <p><a href=\"/uploads/files/YWAM-India-Annual-Report-2016-2017.pdf\" target=\"_blank\">2016 – 2017 FCRA Audited Financial Statement</a></p> <p><a href=\"/uploads/files/YWAM-India-Annual-Report-2015-2016.pdf\" target=\"_blank\">2015-2016 FCRA Audited Financial Statement</a></p> <p><a href=\"/uploads/files/YWAM-India-Annual-Report-2014-2015.pdf\" target=\"_blank\">2014 – 2015 FCRA Audited Financial Statement</a></p>"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "items": [
+    {
+     "t": "row",
+     "cols": [
+      {
+       "span": 6,
+       "items": [
+        {
+         "t": "text",
+         "html": "<h3>2021 - 2022</h3><p><a href=\"https://ywamindia.org/wp-content/uploads/Financials/FCRA%20Quarterly%20Reports/2021-2022/2021-2022_FCRA_QR_Apr-Jun_Q1.pdf\" target=\"_blank\">Apr to Jun (Q1)</a> <p><a href=\"https://ywamindia.org/wp-content/uploads/Financials/FCRA%20Quarterly%20Reports/2021-2022/2021-2022_FCRA_QR_Jul-Sep_Q2.pdf\" target=\"_blank\">Jul to Sep (Q2)</a></p> <p><a href=\"https://ywamindia.org/wp-content/uploads/Financials/FCRA%20Quarterly%20Reports/2021-2022/2021-2022_FCRA_QR_Oct-Dec_Q3.pdf\" target=\"_blank\">Oct to Dec (Q3)</a></p> <p><a href=\"https://ywamindia.org/wp-content/uploads/Financials/FCRA%20Quarterly%20Reports/2021-2022/2021-2022_FCRA_QR_Jan-Mar_Q4.pdf\" target=\"_blank\">Jan to Mar (Q4)</a></p></p><h3>2020 - 2021</h3><p><a href=\"/uploads/files/2020-2021_FCRA_QR_Apr-Jun_Q1.pdf\" target=\"_blank\">Apr to Jun (Q1)</a></p> <p><a href=\"/uploads/files/2020-2021_FCRA_QR_July-Sep_Q2.pdf\" target=\"_blank\">July to Sep (Q2)</a></p> <p><a href=\"/uploads/files/2020-2021_FCRA_QR_Oct-Dec_Q3.pdf\" target=\"_blank\">Oct to Dec (Q3)</a></p> <p><a href=\"/uploads/files/2020-2021_FCRA_QR_Jan-Mar_Q4.pdf\" target=\"_blank\">Jan to Mar (Q4)</a></p><h3>2019 - 2020</h3><p><a href=\"/uploads/files/2019-2020_FCRA_QR_Apr-Jun_Q1.pdf\" target=\"_blank\">Apr to Jun (Q1)</a></p> <p><a href=\"/uploads/files/2019-2020_FCRA_QR_Jul-Sep_Q2.pdf\" target=\"_blank\">Jul to Sep (Q2)</a></p> <p><a href=\"/uploads/files/2019-2020_FCRA_QR_Oct-Dec_Q3.pdf\" target=\"_blank\">Oct to Dec (Q3)</a></p> <p><a href=\"/uploads/files/2019-2020_FCRA_QR_Jan-Mar_Q4.pdf\" target=\"_blank\">Jan to Mar (Q4)</a></p><h3>2015 – 2019</h3><h4><strong>2018 – 2019</strong></h4> <p><a href=\"/uploads/files/2018-2019_FCRA_QR_Apr-Jun_Q1.pdf\" target=\"_blank\">Apr to Jun (Q1)</a></p> <p><a href=\"/uploads/files/2018-2019_FCRA_QR_Jul-Sep_Q2.pdf\" target=\"_blank\">Jul to Sep (Q2)</a></p> <p><a href=\"/uploads/files/2018-2019_FCRA_QR_Oct-Dec_Q3.pdf\" target=\"_blank\">Oct to Dec (Q3)</a></p> <p><a href=\"/uploads/files/2018-2019_FCRA_QR_Jan-Mar_Q4.pdf\" target=\"_blank\">Jan to Mar (Q4)</a><strong></strong></p> <h4><strong></strong></h4> <h4><strong>2017 – 2018</strong></h4> <p><a href=\"/uploads/files/2017-2018_FCRA_QR_Apr-Jun_Q1.pdf\" target=\"_blank\">Apr to Jun (Q1)</a></p> <p><a href=\"/uploads/files/2017-2018_FCRA_QR_Jul-Sep_Q2.pdf\" target=\"_blank\">Jul to Sep (Q2)</a></p> <p><a href=\"/uploads/files/2017-2018_FCRA_QR_Oct-Dec_Q3.pdf\" target=\"_blank\">Oct to Dec (Q3)</a></p> <p><a href=\"/uploads/files/2017-2018_FCRA_QR_Jan-Mar_Q4.pdf\" target=\"_blank\">Jan to Mar (Q4)</a></p> <h4><strong></strong></h4> <h4><strong>2016 – 2017</strong></h4> <p><a href=\"/uploads/files/2016-2017_FCRA_QR_Apr-Jun_Q1.pdf\" target=\"_blank\">Apr to Jun (Q1)</a></p> <p><a href=\"/uploads/files/2016-2017_FCRA_QR_Jul-Sep_Q2.pdf\" target=\"_blank\">Jul to Sep (Q2)</a></p> <p><a href=\"/uploads/files/2016-2017_FCRA_QR_Oct-Dec_Q3.pdf\" target=\"_blank\">Oct to Dec (Q3)</a></p> <p><a href=\"/uploads/files/2016-2017_FCRA_QR_Jan-Mar_Q4.pdf\" target=\"_blank\">Jan to Mar (Q4)</a></p>  <h4><strong>2015 – 2016</strong></h4> <p><a href=\"/uploads/files/2015-2016_FCRA_QR_Oct-Dec-Q3.pdf\" target=\"_blank\">Oct to Dec (Q3)</a></p> <p><a href=\"/uploads/files/2015-2016_FCRA_QR_Jan-Mar-Q4.pdf\" target=\"_blank\">Jan to Mar (Q4)</a></p>"
+        }
+       ]
+      },
+      {
+       "span": 6,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/ywam_in_foreign_contribution.jpg",
+         "alt": "Quarterly Reports of Foreign Contribution Received",
+         "layout": "poster",
+         "caption": "<h1>Quarterly Reports of Foreign Contribution Received</h1>"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

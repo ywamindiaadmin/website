@@ -1,0 +1,50 @@
+{
+ "path": "/contact/",
+ "title": "Contact",
+ "description": "",
+ "type": "page",
+ "sections": [
+  {
+   "id": "intro",
+   "background": {
+    "src": "uploads/ywam_in.jpg",
+    "focus": "0.5,0.5"
+   },
+   "items": [
+    {
+     "t": "text",
+     "html": "<h1>Contact</h1>"
+    }
+   ]
+  },
+  {
+   "id": "main",
+   "tone": "sand",
+   "items": [
+    {
+     "t": "form",
+     "name": "Contact form",
+     "fields": [
+      {
+       "type": "text",
+       "label": "Full Name",
+       "required": true
+      },
+      {
+       "type": "email",
+       "label": "Email Address",
+       "required": true
+      },
+      {
+       "type": "textarea",
+       "label": "Message",
+       "required": true
+      }
+     ],
+     "button": "Send",
+     "thanks": "Thanks for contacting us"
+    }
+   ]
+  }
+ ]
+}

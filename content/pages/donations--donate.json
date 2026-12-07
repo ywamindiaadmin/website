@@ -1,0 +1,14 @@
+{
+ "path": "/donations/donate/",
+ "title": "Donate",
+ "description": "Support the work of Youth With A Mission India.",
+ "type": "page",
+ "sections": [
+  {"id": "intro", "background": {"src": "uploads/landing_hero.jpg", "focus": "0.5,0.5"},
+   "items": [{"t": "text", "html": "<h1 class=\"ta-center\">Donate</h1><p class=\"ta-center\">serving communities across India</p>"}]},
+  {"id": "main", "items": [
+   {"t": "text", "html": "<h2 class=\"ta-center\">Support Our Work</h2><p class=\"ta-center\">Thank you for wanting to give to Youth With A Mission India. Please contact our Chennai office (Admin) and we will help you with your gift.</p><p class=\"ta-center\"><strong>Phone:</strong> <a href=\"tel:+914424718410\">+91-44-24718410</a><br><strong>Email:</strong> <a href=\"mailto:ywamin@gmail.com\">ywamin@gmail.com</a></p>"},
+   {"t": "button", "text": "Contact Us", "url": "/contact/", "size": "medium", "align": "center"}
+  ]}
+ ]
+}

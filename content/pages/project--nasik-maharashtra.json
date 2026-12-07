@@ -1,0 +1,128 @@
+{
+ "path": "/project/nasik-maharashtra/",
+ "title": "Nasik, Maharashtra",
+ "description": "",
+ "type": "page",
+ "sections": [
+  {
+   "id": "intro",
+   "background": {
+    "src": "uploads/cdc-w9KEokhajKw-unsplash.jpg",
+    "focus": "0.5,0.5"
+   },
+   "items": [
+    {
+     "t": "text",
+     "html": "<h1>COVID-19 Relief</h1>"
+    },
+    {
+     "t": "text",
+     "html": "<p class=\"ta-center\">Nasik, Maharashtra</p>"
+    }
+   ]
+  },
+  {
+   "id": "main",
+   "items": [
+    {
+     "t": "row",
+     "cols": [
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/IMG-20200416-WA0036.jpg",
+         "alt": "",
+         "ratio": 67
+        }
+       ]
+      },
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/IMG-20200416-WA0088.jpg",
+         "alt": "",
+         "ratio": 67
+        }
+       ]
+      },
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/IMG-20200417-WA0079.jpg",
+         "alt": "",
+         "ratio": 67
+        }
+       ]
+      },
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/IMG-20200417-WA0107.jpg",
+         "alt": "",
+         "ratio": 67
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "row",
+     "cols": [
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/IMG-20200417-WA0118.jpg",
+         "alt": "",
+         "ratio": 67
+        }
+       ]
+      },
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/IMG-20200417-WA0124.jpg",
+         "alt": "",
+         "ratio": 67
+        }
+       ]
+      },
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/IMG-20200417-WA0136.jpg",
+         "alt": "",
+         "ratio": 67
+        }
+       ]
+      },
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/IMG-20200417-WA0037.jpg",
+         "alt": "",
+         "ratio": 67
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

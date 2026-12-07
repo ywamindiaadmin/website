@@ -1,0 +1,128 @@
+{
+ "path": "/project/mahabalipuram-tamil-nadu/",
+ "title": "Mahabalipuram, Tamil Nadu",
+ "description": "",
+ "type": "page",
+ "sections": [
+  {
+   "id": "intro",
+   "background": {
+    "src": "uploads/cdc-w9KEokhajKw-unsplash.jpg",
+    "focus": "0.5,0.5"
+   },
+   "items": [
+    {
+     "t": "text",
+     "html": "<h1>COVID-19 Relief</h1>"
+    },
+    {
+     "t": "text",
+     "html": "<p class=\"ta-center\">Mahabalipuram, Tamil Nadu</p>"
+    }
+   ]
+  },
+  {
+   "id": "main",
+   "items": [
+    {
+     "t": "row",
+     "cols": [
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/IMG-20200414-WA0053.jpg",
+         "alt": "",
+         "ratio": 67
+        }
+       ]
+      },
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/IMG-20200414-WA0054.jpg",
+         "alt": "",
+         "ratio": 67
+        }
+       ]
+      },
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/IMG-20200414-WA0055.jpg",
+         "alt": "",
+         "ratio": 67
+        }
+       ]
+      },
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/IMG-20200414-WA0057.jpg",
+         "alt": "",
+         "ratio": 67
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "row",
+     "cols": [
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/IMG-20200414-WA0058-1.jpg",
+         "alt": "",
+         "ratio": 67
+        }
+       ]
+      },
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/IMG-20200414-WA0060.jpg",
+         "alt": "",
+         "ratio": 67
+        }
+       ]
+      },
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/IMG-20200414-WA0062.jpg",
+         "alt": "",
+         "ratio": 67
+        }
+       ]
+      },
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/IMG-20200414-WA0063.jpg",
+         "alt": "",
+         "ratio": 67
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

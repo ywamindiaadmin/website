@@ -1,0 +1,128 @@
+{
+ "path": "/project/sathyasai-nagar-tamil-nadu/",
+ "title": "Sathyasai Nagar, Tamil Nadu",
+ "description": "",
+ "type": "page",
+ "sections": [
+  {
+   "id": "intro",
+   "background": {
+    "src": "uploads/cdc-w9KEokhajKw-unsplash.jpg",
+    "focus": "0.5,0.5"
+   },
+   "items": [
+    {
+     "t": "text",
+     "html": "<h1>COVID-19 Relief</h1>"
+    },
+    {
+     "t": "text",
+     "html": "<p class=\"ta-center\">Sathyasai Nagar, Tamil Nadu</p>"
+    }
+   ]
+  },
+  {
+   "id": "main",
+   "items": [
+    {
+     "t": "row",
+     "cols": [
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/IMG_20200412_153917.jpg",
+         "alt": "",
+         "ratio": 67
+        }
+       ]
+      },
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/IMG_20200412_154020.jpg",
+         "alt": "",
+         "ratio": 67
+        }
+       ]
+      },
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/IMG_20200412_154620.jpg",
+         "alt": "",
+         "ratio": 67
+        }
+       ]
+      },
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/IMG_20200412_154740.jpg",
+         "alt": "",
+         "ratio": 67
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "row",
+     "cols": [
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/IMG_20200412_165719.jpg",
+         "alt": "",
+         "ratio": 67
+        }
+       ]
+      },
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/IMG_20200412_184712.jpg",
+         "alt": "",
+         "ratio": 67
+        }
+       ]
+      },
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/IMG_20200412_190247.jpg",
+         "alt": "",
+         "ratio": 67
+        }
+       ]
+      },
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/IMG_20200412_202846.jpg",
+         "alt": "",
+         "ratio": 67
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

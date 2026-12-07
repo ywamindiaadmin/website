@@ -1,0 +1,64 @@
+{
+ "path": "/get-involved/",
+ "title": "Get Involved",
+ "description": "",
+ "type": "page",
+ "sections": [
+  {
+   "id": "intro",
+   "background": {
+    "src": "uploads/street_kids.jpg",
+    "focus": "0.5,0.5"
+   },
+   "items": [
+    {
+     "t": "text",
+     "html": "<p class=\"ta-center\">Get Involved</p>"
+    },
+    {
+     "t": "text",
+     "html": "<p class=\"ta-center\">get trained, give or volunteer</p>"
+    }
+   ]
+  },
+  {
+   "id": "main",
+   "items": [
+    {
+     "t": "row",
+     "cols": [
+      {
+       "span": 4,
+       "items": [
+        {
+         "t": "text",
+         "html": "<h1>Training</h1>",
+         "tone": "red"
+        }
+       ]
+      },
+      {
+       "span": 4,
+       "items": [
+        {
+         "t": "text",
+         "html": "<h1>Volunteer</h1>",
+         "tone": "orange"
+        }
+       ]
+      },
+      {
+       "span": 4,
+       "items": [
+        {
+         "t": "text",
+         "html": "<h1>Give</h1>"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

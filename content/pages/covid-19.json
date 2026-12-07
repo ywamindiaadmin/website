@@ -1,0 +1,100 @@
+{
+ "path": "/covid-19/",
+ "title": "COVID-19",
+ "description": "",
+ "type": "list",
+ "sections": [
+  {
+   "id": "intro",
+   "background": {
+    "src": "uploads/PHOTO-2020-04-21-18-39-12-3.jpg",
+    "focus": "0.5,0.5"
+   },
+   "items": [
+    {
+     "t": "text",
+     "html": "<h1>COVID-19 Relief Work</h1>"
+    },
+    {
+     "t": "text",
+     "html": "<p class=\"ta-center\">Relief program for victims of COVID-19</p>"
+    },
+    {
+     "t": "row",
+     "cols": [
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "text",
+         "html": "<h2 class=\"ta-center\">25,000</h2><p class=\"ta-center\">Families Supported</p>"
+        }
+       ]
+      },
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "text",
+         "html": "<h2 class=\"ta-center\">100</h2><p class=\"ta-center\">Locations Reached</p>"
+        }
+       ]
+      },
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "text",
+         "html": "<h2 class=\"ta-center\">15+</h2><p class=\"ta-center\">States Served</p>"
+        }
+       ]
+      },
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "text",
+         "html": "<h2 class=\"ta-center\">1000+</h2><p class=\"ta-center\">Volunteers Engaged</p>",
+         "tone": "sand"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "heading": "Relief projects",
+ "posts": [
+  {
+   "title": "Nasik, Maharashtra",
+   "url": "/project/nasik-maharashtra/",
+   "image": "uploads/IMG-20200416-WA0036.jpg",
+   "excerpt": ""
+  },
+  {
+   "title": "Goa",
+   "url": "/project/goa/",
+   "image": "uploads/PHOTO-2020-04-21-18-39-12-3.jpg",
+   "excerpt": ""
+  },
+  {
+   "title": "Navi Mumbai, Maharashtra",
+   "url": "/project/navi-mumbai-maharashtra/",
+   "image": "uploads/IMG_20200409_143404.jpg",
+   "excerpt": ""
+  },
+  {
+   "title": "Sathyasai Nagar, Tamil Nadu",
+   "url": "/project/sathyasai-nagar-tamil-nadu/",
+   "image": "uploads/IMG_20200412_154020.jpg",
+   "excerpt": ""
+  },
+  {
+   "title": "Mahabalipuram, Tamil Nadu",
+   "url": "/project/mahabalipuram-tamil-nadu/",
+   "image": "uploads/IMG-20200414-WA0054.jpg",
+   "excerpt": ""
+  }
+ ]
+}

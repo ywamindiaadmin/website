@@ -1,0 +1,34 @@
+{
+ "path": "/care-for-lepers/",
+ "title": "Care For Lepers",
+ "description": "",
+ "type": "page",
+ "sections": [
+  {
+   "id": "intro",
+   "background": {
+    "src": "uploads/leprosy_indore.jpg",
+    "focus": "0.5,0.5"
+   },
+   "items": [
+    {
+     "t": "text",
+     "html": "<p class=\"ta-center\">Care For Lepers</p>"
+    },
+    {
+     "t": "text",
+     "html": "<p class=\"ta-center\">restoring dignity and life among the lepers</p>"
+    }
+   ]
+  },
+  {
+   "id": "main",
+   "items": [
+    {
+     "t": "text",
+     "html": "<p>In 1997, we set up a project to care for lepers in Ambala. Since then, two more projects have started in Indore and Chennai. Our aim is to:</p> <ul> <li>Run mobile medical clinics and dispensaries.</li> <li>Set up counselling and rehabilitation centers</li> <li>Establish educational programmes for the children of lepers</li> <li>Facilitate income generation projects</li> <li>Restore dignity to the lepers</li> </ul> <p>At present, we visit the lepers, bathe their wounds and sores, cut away dead skin, apply medicines, and change dressings. Our vision is to expand this program to many cities across India.</p>"
+    }
+   ]
+  }
+ ]
+}

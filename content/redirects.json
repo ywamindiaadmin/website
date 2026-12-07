@@ -1,0 +1,52 @@
+{
+ "redirects": [
+  {
+   "from": "/project/333/",
+   "to": "/covid-19/"
+  },
+  {
+   "from": "/project_category/tamil-nadu/",
+   "to": "/covid-19/"
+  },
+  {
+   "from": "/project_category/maharashtra/",
+   "to": "/covid-19/"
+  },
+  {
+   "from": "/project_category/goa/",
+   "to": "/covid-19/"
+  },
+  {
+   "from": "/donation-confirmation/",
+   "to": "/donations/donate/"
+  },
+  {
+   "from": "/donation-failed/",
+   "to": "/donations/donate/"
+  },
+  {
+   "from": "/donor-dashboard/",
+   "to": "/donations/donate/"
+  },
+  {
+   "from": "/donate/",
+   "to": "/donations/donate/"
+  },
+  {
+   "from": "/donations/",
+   "to": "/donations/donate/"
+  },
+  {
+   "from": "/project/",
+   "to": "/covid-19/"
+  },
+  {
+   "from": "/disclaimer/",
+   "to": "/ywam-india-disclaimer/"
+  },
+  {
+   "from": "/about/",
+   "to": "/about-us/"
+  }
+ ]
+}

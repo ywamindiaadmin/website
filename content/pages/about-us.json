@@ -1,0 +1,61 @@
+{
+ "path": "/about-us/",
+ "title": "About Us",
+ "description": "",
+ "type": "page",
+ "sections": [
+  {
+   "id": "intro",
+   "background": {
+    "src": "uploads/literacy_sh_pune.jpg",
+    "focus": "0.5,0.5"
+   },
+   "items": [
+    {
+     "t": "text",
+     "html": "<h1>About Us</h1>"
+    },
+    {
+     "t": "text",
+     "html": "<p class=\"ta-center\">Youth With A Mission India</p>"
+    }
+   ]
+  },
+  {
+   "id": "main",
+   "tone": "sand",
+   "items": [
+    {
+     "t": "row",
+     "cols": [
+      {
+       "span": 5,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/ramtekdi_tailoring_sangeets_pune.jpg",
+         "alt": ""
+        }
+       ]
+      },
+      {
+       "span": 7,
+       "items": [
+        {
+         "t": "line"
+        },
+        {
+         "t": "text",
+         "html": "<p>In 1985, Youth With A Mission (YWAM) India began with a broad-based agenda: To offer help, relief, and opportunities for a better life to the downtrodden and distressed sections of society.</p> <p>Over the years, the Trust has pioneered various welfare and empowerment programs among street children, lepers, those living with HIV/AIDS, drug addicts, and the poor and needy. We seek to bring dignity, self worth and purpose to their lives.</p> <p>This is our way of giving back to society — by being the ones who hear the silent cry of the helpless. If you would like to use your time and resources to help those less fortunate, there’s always room for another helping hand.</p> <p>YWAM India also inspires for transformational leadership &amp; equips young people for volunteer services in life affirming projects.</p>"
+        },
+        {
+         "t": "line"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

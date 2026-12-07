@@ -1,0 +1,122 @@
+{
+ "path": "/projects/",
+ "title": "Our Projects",
+ "description": "",
+ "type": "page",
+ "sections": [
+  {
+   "id": "intro",
+   "background": {
+    "src": "uploads/rf-2-pic.jpg",
+    "focus": "0.5,0.5"
+   },
+   "items": [
+    {
+     "t": "text",
+     "html": "<h1>Our Projects</h1>"
+    }
+   ]
+  },
+  {
+   "id": "main",
+   "tone": "sand",
+   "items": [
+    {
+     "t": "text",
+     "html": "<p class=\"ta-center\">YWAM India serves the nation through a wide variety of projects in all aspects of the society.</p>"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "items": [
+    {
+     "t": "row",
+     "cols": [
+      {
+       "span": 6,
+       "items": [
+        {
+         "t": "text",
+         "html": "<h4 class=\"ta-center\">Our Projects</h4> <p class=\"ta-center\">click to know more about each project</p>",
+         "tone": "orange"
+        }
+       ]
+      },
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/street_kids.jpg",
+         "alt": "Street Children",
+         "layout": "poster",
+         "caption": "<h1 class=\"ta-center\">Street Children</h1>",
+         "link": "/street-children/"
+        }
+       ]
+      },
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/ywam_slums_hero.jpg",
+         "alt": "Slums",
+         "layout": "poster",
+         "caption": "<h1 class=\"ta-center\">Slums</h1>",
+         "link": "/slum-work/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "row",
+     "cols": [
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/leprosy_indore.jpg",
+         "alt": "Lepers",
+         "layout": "poster",
+         "caption": "<h1 class=\"ta-center\">Lepers</h1>",
+         "link": "/care-for-lepers/"
+        }
+       ]
+      },
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/disaster_relief_northindia.jpg",
+         "alt": "HIV/AIDS",
+         "layout": "poster",
+         "caption": "<h1 class=\"ta-center\">HIV/AIDS</h1>",
+         "link": "/hiv-aids-care-program/"
+        }
+       ]
+      },
+      {
+       "span": 6,
+       "items": [
+        {
+         "t": "text",
+         "html": "<h4 class=\"ta-center\"><a href=\"/get-involved/\">Get Involved</a></h4> <p class=\"ta-center\">click to know more</p>",
+         "tone": "red"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "text",
+     "html": "<p class=\"ta-center\">YWAM India servers in more area than mentioned above. We will be adding more information soon.</p>"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "path": "/",
+ "title": "Youth With A Mission India",
+ "description": "",
+ "type": "index",
+ "sections": [
+  {
+   "id": "intro",
+   "background": {
+    "src": "uploads/landing_hero.jpg",
+    "focus": "0.5,0.5"
+   },
+   "items": [
+    {
+     "t": "text",
+     "html": "<h1>Giving Back To Society</h1> <h1>Where Needed The Most</h1>"
+    },
+    {
+     "t": "text",
+     "html": "<p class=\"ta-center\">serving communities across India</p>"
+    }
+   ]
+  },
+  {
+   "id": "main",
+   "items": [
+    {
+     "t": "text",
+     "html": "<h2 class=\"ta-center\">Our Work Across India</h2> <p class=\"ta-center\">We serve street children, slum communities, people affected by leprosy and those living with HIV/AIDS, bringing dignity, care and hope to the people society often overlooks.</p>"
+    },
+    {
+     "t": "row",
+     "cols": [
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/street_kids.jpg",
+         "alt": "Street Children",
+         "layout": "card",
+         "ratio": 125,
+         "caption": "<h4>Street Children</h4> <p>Reuniting children with their families and getting them off the streets in Chennai, Hyderabad, Kolkata and Delhi.</p>",
+         "link": "/street-children/"
+        }
+       ]
+      },
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/ywam_slums_hero.jpg",
+         "alt": "Slum Communities",
+         "layout": "card",
+         "ratio": 125,
+         "caption": "<h4>Slum Communities</h4> <p>Community development, hygiene education and primary health care in slums across major Indian cities.</p>",
+         "link": "/slum-work/"
+        }
+       ]
+      },
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/leprosy_indore.jpg",
+         "alt": "Care for Lepers",
+         "layout": "card",
+         "ratio": 125,
+         "caption": "<h4>Care for Lepers</h4> <p>Mobile clinics, counselling, rehabilitation and education in Ambala, Indore and Chennai since 1997.</p>",
+         "link": "/care-for-lepers/"
+        }
+       ]
+      },
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/disaster_relief_northindia.jpg",
+         "alt": "HIV/AIDS Care",
+         "layout": "card",
+         "ratio": 125,
+         "caption": "<h4>HIV/AIDS Care</h4> <p>Home care and a hospice in Chennai, caring for people facing illness and rejection.</p>",
+         "link": "/hiv-aids-care-program/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "row",
+     "cols": [
+      {
+       "span": 6,
+       "items": [
+        {
+         "t": "button",
+         "text": "See All Projects",
+         "url": "/projects/",
+         "size": "medium",
+         "align": "right",
+         "style": "outline"
+        }
+       ]
+      },
+      {
+       "span": 6,
+       "items": [
+        {
+         "t": "button",
+         "text": "Donate Now",
+         "url": "/donations/donate/",
+         "size": "medium",
+         "align": "left"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "tone": "sand",
+   "items": [
+    {
+     "t": "row",
+     "cols": [
+      {
+       "span": 5,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/fooddistribution_unknown.jpg",
+         "alt": "",
+         "ratio": 125
+        }
+       ]
+      },
+      {
+       "span": 7,
+       "items": [
+        {
+         "t": "line"
+        },
+        {
+         "t": "text",
+         "html": "<h1 class=\"ta-center\">Youth With A Mission India Has Been Giving Back To Society For Decades</h1>"
+        },
+        {
+         "t": "text",
+         "html": "<p class=\"ta-center\">which makes it a great place to commit your time and resources</p>"
+        },
+        {
+         "t": "line"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "background": {
+    "src": "uploads/landing_parallex.jpg",
+    "focus": "0.5,0.5"
+   },
+   "tone": "dark",
+   "items": [
+    {
+     "t": "text",
+     "html": "<h1>Broad Opportunities</h1> <h3>Many opportunities to choose from</h3>"
+    },
+    {
+     "t": "line"
+    },
+    {
+     "t": "text",
+     "html": "<p class=\"ta-center\">Over the years YWAM India has pioneered various welfare and empowerment programs among street children, lepers, those living with HIV/AIDS, drug addicts, and the poor and needy. We seek to bring dignity, self worth and purpose to their lives. We have a broad agenda: to offer help, relief, and opportunities for a better life to the unfortunate and distressed sections of the society. We do such, as we believe in a God who is merciful and gracious, and it is this belief that we hope to offer in our actions to our neighbors.</p>"
+    }
+   ]
+  }
+ ]
+}

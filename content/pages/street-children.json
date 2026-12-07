@@ -1,0 +1,34 @@
+{
+ "path": "/street-children/",
+ "title": "Street Children",
+ "description": "",
+ "type": "page",
+ "sections": [
+  {
+   "id": "intro",
+   "background": {
+    "src": "uploads/street_kids.jpg",
+    "focus": "0.5,0.5"
+   },
+   "items": [
+    {
+     "t": "text",
+     "html": "<p class=\"ta-center\">Street Children</p>"
+    },
+    {
+     "t": "text",
+     "html": "<p class=\"ta-center\">caring for the destitue and exploited</p>"
+    }
+   ]
+  },
+  {
+   "id": "main",
+   "items": [
+    {
+     "t": "text",
+     "html": "<p>Rootless and left to fend for themselves, India’s street children are exploited, abused, denied parenting, a safe home, food and education. We have projects to aid street children in various locations in India like Chennai, Hyderabad, Kolkata and Delhi</p> <ul> <li>Reunite children with their families</li> <li>Get them off the streets permanently</li> <li>Prepare them to live in society</li> <li>Provide homes for those who are truly destitute</li> <li>Offer counselling for disturbed children</li> </ul> <p>Over 7,000 children have used our shelters. Some come to stay, others drop in for a daily bath and meal. To date, we have reunited over 60 children with their families, enrolled 18 children in school, and provided vocational training to 30 boys who now hold well-paid jobs.</p>"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "path": "/project/goa/",
+ "title": "Goa",
+ "description": "",
+ "type": "page",
+ "sections": [
+  {
+   "id": "intro",
+   "background": {
+    "src": "uploads/cdc-w9KEokhajKw-unsplash.jpg",
+    "focus": "0.5,0.5"
+   },
+   "items": [
+    {
+     "t": "text",
+     "html": "<h1>COVID-19 Relief</h1>"
+    },
+    {
+     "t": "text",
+     "html": "<p class=\"ta-center\">Goa</p>"
+    }
+   ]
+  },
+  {
+   "id": "main",
+   "items": [
+    {
+     "t": "row",
+     "cols": [
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/PHOTO-2020-04-21-18-39-12-1.jpg",
+         "alt": "",
+         "ratio": 67
+        }
+       ]
+      },
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/PHOTO-2020-04-21-18-39-12-3-1.jpg",
+         "alt": "",
+         "ratio": 67
+        }
+       ]
+      },
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/PHOTO-2020-04-21-18-39-12-3.jpg",
+         "alt": "",
+         "ratio": 67
+        }
+       ]
+      },
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/PHOTO-2020-04-21-18-39-12-4.jpg",
+         "alt": "",
+         "ratio": 67
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "row",
+     "cols": [
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/PHOTO-2020-04-21-18-39-12.jpg",
+         "alt": "",
+         "ratio": 67
+        }
+       ]
+      },
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/PHOTO-2020-04-21-18-39-12-5-1.jpg",
+         "alt": "",
+         "ratio": 67
+        }
+       ]
+      },
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/PHOTO-2020-04-21-18-39-12-2.jpg",
+         "alt": "",
+         "ratio": 67
+        }
+       ]
+      },
+      {
+       "span": 3,
+       "items": [
+        {
+         "t": "image",
+         "src": "uploads/PHOTO-2020-04-21-18-36-38.jpg",
+         "alt": "",
+         "ratio": 67
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
